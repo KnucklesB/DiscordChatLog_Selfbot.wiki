@@ -1,6 +1,8 @@
 # → NUNCA COMPARTILHE O SEU TOKEN ←
 **NÃO escaneie QR codes estranhos.**
 
+**Don't speak portuguese? [use this english version](https://github.com/Tyrrrz/DiscordChatExporter/wiki/Obtaining-Token-and-Channel-IDs)**
+
 token fornece <u>acesso total</u> para uma conta.<br/>
 Para redefinir um token, altere a senha da sua conta.<br/>
 
